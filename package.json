@@ -1,0 +1,41 @@
+{
+	"name": "kiwisoup",
+	"displayName": "Kiwisoup",
+	"description": "Soup á la kiwi",
+	"publisher": "maanex",
+	"version": "0.1.0",
+	"license": "MIT",
+	"engines": {
+		"vscode": "^1.39.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color-theme",
+		"dark",
+		"light"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Kiwisoup Light",
+				"uiTheme": "vs",
+				"path": "./themes/kiwisoup-light.json"
+			},
+			{
+				"label": "Kiwisoup Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/kiwisoup-dark.json"
+			}
+		]
+	},
+	"scripts": {
+		"package": "vsce package",
+		"publish": "vsce publish"
+	},
+	"devDependencies": {
+		"@vscode/vsce": "^3.0.0"
+	}
+}
