@@ -2,10 +2,16 @@
 
 Soup á la kiwi
 
-Two color themes:
-
-- **Kiwisoup Light**
-- **Kiwisoup Dark**
+<table>
+  <tr>
+    <th>Kiwisoup Light</th>
+    <th>Kiwisoup Dark</th>
+  </tr>
+  <tr>
+    <td><img src=".github/light.png" alt="Kiwisoup Light"></td>
+    <td><img src=".github/dark.png" alt="Kiwisoup Dark"></td>
+  </tr>
+</table>
 
 ## Credits
 
